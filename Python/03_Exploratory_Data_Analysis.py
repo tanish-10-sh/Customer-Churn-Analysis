@@ -7,5 +7,7 @@ import seaborn as sns
 Data_path="Dataset/Cleaned_Customer_Data.csv"
 Output_dir="Visualizations"
 
-os.makedirs(Output_dir)
+os.makedirs(Output_dir,exist_ok=True)
+
+#lo
 
