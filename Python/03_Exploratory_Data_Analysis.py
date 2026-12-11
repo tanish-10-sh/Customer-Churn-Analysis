@@ -5,5 +5,5 @@ import seaborn as sns
 
 # Folder setup 
 Data_path="Dataset/Cleaned_Customer_Data.csv"
-
+Output_dir="Visu"
 
