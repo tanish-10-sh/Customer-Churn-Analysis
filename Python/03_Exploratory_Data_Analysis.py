@@ -9,5 +9,6 @@ Output_dir="Visualizations"
 
 os.makedirs(Output_dir,exist_ok=True)
 
-#lo
+# Load dataset
+df=
 
