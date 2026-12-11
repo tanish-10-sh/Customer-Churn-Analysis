@@ -82,7 +82,7 @@ df = df.drop_duplicates()
 # Customer ID check
 print(df["customerID"].nunique())
 
-# Cleaned dataset save or Tanish
+# Cleaned dataset save or Tanish kandhowa
 df.to_csv(
     r"Dataset\Cleaned_Customer_Data.csv",
     index=False
